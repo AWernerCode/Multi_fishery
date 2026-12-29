@@ -1,3 +1,4 @@
+# Werner_et_al_2025_functional_response.jl
 ##### File for Functional Responses#####
 
 # Includes Feeding Function and Differential Equation for nutrients, plants, animals, vessel, and clearance rate
