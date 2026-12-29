@@ -1,4 +1,4 @@
-# using Distributions, DifferentialEquations, Random #, BenchmarkTools
+# Werner_et_al_2025_function_set-up.jl
 
 # L is a link matrix, foodWeb is the probability of links existing
 # bm is the body mass of species
