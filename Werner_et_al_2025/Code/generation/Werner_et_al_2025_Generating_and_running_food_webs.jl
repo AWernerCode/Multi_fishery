@@ -1,3 +1,5 @@
+# Werner_et_al_2025_Generating_and_running_food_webs.jl
+
 using JLD2, Roots, DataFrames, Distributions, DifferentialEquations, Random, Sundials, StatsBase, LightGraphs
 
 include("Werner_et_al_2025_parameters.jl")
